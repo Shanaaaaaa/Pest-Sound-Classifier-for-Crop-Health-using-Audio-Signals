@@ -1,0 +1,11 @@
+import pygame
+
+pygame.init()
+pygame.mixer.init()
+
+# Change this to your actual WAV file name
+pygame.mixer.music.load("sirikathey.wav")
+pygame.mixer.music.play()
+
+while pygame.mixer.music.get_busy():
+    pygame.time.Clock().tick(10)
